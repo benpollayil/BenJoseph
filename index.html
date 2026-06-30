@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ben Joseph Pollayil — Creative Technologist & Video Editor</title>
+<meta name="description" content="Ben Joseph Pollayil — Video Editor, Content Strategist & Creative Technologist. 30M+ views generated, 1M+ followers managed.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain / Noise overlay -->
+<canvas id="grain"></canvas>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+</div>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-name">BEN JOSEPH POLLAYIL</div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <div class="loader-pct" id="loaderPct">0%</div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">BJP<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about" data-magnetic>About</a>
+      <a href="#work" data-magnetic>Work</a>
+      <a href="#experience" data-magnetic>Experience</a>
+      <a href="#skills" data-magnetic>Skills</a>
+      <a href="#contact" data-magnetic>Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta" data-magnetic>Let's Talk</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-indicator" id="navIndicator"></div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#work">Work</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="smooth-wrapper">
+<div id="smooth-content">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-top">
+      <span class="hero-eyebrow" data-reveal>Coimbatore, India — Available for Work</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line" data-split>BEN</span>
+      <span class="line" data-split>JOSEPH</span>
+      <span class="line" data-split>POLLAYIL</span>
+    </h1>
+    <div class="hero-roles" data-reveal>
+      <span>Creative Technologist</span>
+      <span class="dot">/</span>
+      <span>Video Editor</span>
+      <span class="dot">/</span>
+      <span>Content Strategist</span>
+    </div>
+    <p class="hero-sub" data-reveal>“I don't edit videos.<br>I engineer attention.”</p>
+    <div class="hero-scroll" data-reveal>
+      <span>Scroll</span>
+      <div class="scroll-line"><div class="scroll-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-label" data-reveal><span>01</span> About</div>
+    <p class="about-text">
+      <span data-split-line>I create content that doesn't simply get views.</span>
+      <span data-split-line class="accent">It creates attention.</span>
+      <span data-split-line>I combine storytelling, editing, psychology and</span>
+      <span data-split-line>technology to produce content that performs.</span>
+    </p>
+    <div class="about-tags" data-reveal>
+      <span>Video Editor</span>
+      <span>Content Strategist</span>
+      <span>AI &amp; Data Science Student</span>
+      <span>Python Full Stack Developer</span>
+      <span>Creative Technologist</span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" id="stats">
+    <div class="stats-grid">
+      <div class="stat-card" data-stat="30" data-suffix="M+">
+        <div class="stat-number"><span class="num">0</span><span class="suffix">M+</span></div>
+        <div class="stat-label">Views Generated</div>
+      </div>
+      <div class="stat-card" data-stat="10" data-suffix="M+">
+        <div class="stat-number"><span class="num">0</span><span class="suffix">M+</span></div>
+        <div class="stat-label">Reach</div>
+      </div>
+      <div class="stat-card" data-stat="1" data-suffix="M+">
+        <div class="stat-number"><span class="num">0</span><span class="suffix">M+</span></div>
+        <div class="stat-label">Followers Managed</div>
+      </div>
+      <div class="stat-card" data-stat="200" data-suffix="+">
+        <div class="stat-number"><span class="num">0</span><span class="suffix">+</span></div>
+        <div class="stat-label">Videos Edited</div>
+      </div>
+      <div class="stat-card" data-stat="1" data-suffix="+">
+        <div class="stat-number"><span class="num">0</span><span class="suffix">+</span></div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-card stat-card--text">
+        <div class="stat-label-big">Creative<br>Strategy</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="section-label" data-reveal><span>02</span> Experience</div>
+    <div class="timeline">
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-meta">
+          <span class="timeline-year">2026</span>
+          <span class="timeline-loc">Coimbatore</span>
+        </div>
+        <div class="timeline-body">
+          <h3>Brightside English</h3>
+          <p class="timeline-role">Content Associate</p>
+          <ul>
+            <li>Edited 200+ short-form videos including Instagram Reels and promotional ads</li>
+            <li>Grew the brand's social page to over 1M followers</li>
+            <li>Generated 30M+ views within a single month</li>
+            <li>Achieved 10M+ reach through strategic video campaigns</li>
+            <li>Owned end-to-end content strategy and workflow</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-meta">
+          <span class="timeline-year">Ongoing</span>
+          <span class="timeline-loc">Coimbatore</span>
+        </div>
+        <div class="timeline-body">
+          <h3>Make A Difference (MAD)</h3>
+          <p class="timeline-role">Volunteer</p>
+          <ul>
+            <li>Taught underprivileged children as part of community education initiatives</li>
+            <li>Contributed time toward accessible education and mentorship</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="education">
+      <h4>Education</h4>
+      <div class="edu-grid">
+        <div class="edu-item" data-reveal>
+          <span class="edu-year">2026</span>
+          <span class="edu-title">B.Sc. Computer Science — AI &amp; Data Science</span>
+        </div>
+        <div class="edu-item" data-reveal>
+          <span class="edu-year">Completed</span>
+          <span class="edu-title">Python Full Stack Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-label" data-reveal><span>03</span> Skills</div>
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal><span>Adobe Premiere Pro</span></div>
+      <div class="skill-card" data-reveal><span>After Effects</span></div>
+      <div class="skill-card" data-reveal><span>DaVinci Resolve</span></div>
+      <div class="skill-card" data-reveal><span>Photoshop</span></div>
+      <div class="skill-card" data-reveal><span>CapCut</span></div>
+      <div class="skill-card" data-reveal><span>Python</span></div>
+      <div class="skill-card" data-reveal><span>HTML</span></div>
+      <div class="skill-card" data-reveal><span>CSS</span></div>
+      <div class="skill-card" data-reveal><span>JavaScript</span></div>
+      <div class="skill-card" data-reveal><span>Content Strategy</span></div>
+      <div class="skill-card" data-reveal><span>Motion Graphics</span></div>
+    </div>
+  </section>
+
+  <!-- WORK / PROJECTS -->
+  <section class="work" id="work">
+    <div class="section-label" data-reveal><span>04</span> Selected Work</div>
+
+    <article class="project-card" data-reveal>
+      <div class="project-media">
+        <div class="project-placeholder">
+          <span>Reel Campaign</span>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>Instagram Growth Engine</h3>
+        <p>A reel strategy and editing system built to scale Brightside English past 1M followers — 30M+ views in a single month.</p>
+        <div class="project-tags"><span>Strategy</span><span>Editing</span><span>Growth</span></div>
+      </div>
+    </article>
+
+    <article class="project-card" data-reveal>
+      <div class="project-media">
+        <div class="project-placeholder">
+          <span>Brand Ad Series</span>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>Promotional Ad Campaigns</h3>
+        <p>End-to-end production — scripting, shoot direction, edit and color grade — for high-converting promotional reels.</p>
+        <div class="project-tags"><span>Production</span><span>Color Grading</span></div>
+      </div>
+    </article>
+
+    <article class="project-card" data-reveal>
+      <div class="project-media">
+        <div class="project-placeholder">
+          <span>Content Pillars</span>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>Content Strategy System</h3>
+        <p>A repeatable content pillar and posting framework engineered around platform algorithms and audience retention.</p>
+        <div class="project-tags"><span>Content Strategy</span><span>Analytics</span></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-glow"></div>
+    <h2 class="contact-title">
+      <span class="line" data-split>LET'S CREATE</span>
+      <span class="line" data-split>SOMETHING</span>
+      <span class="line" data-split>EXTRAORDINARY</span>
+    </h2>
+    <a href="tel:9037438190" class="contact-cta" data-magnetic>Start a Conversation</a>
+    <div class="contact-links">
+      <a href="tel:9037438190" data-magnetic>+91 90374 38190</a>
+      <span class="contact-loc">Coimbatore, Tamil Nadu</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Ben Joseph Pollayil</span>
+    <span>Built with intent.</span>
+  </footer>
+
+</div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
